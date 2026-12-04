@@ -180,18 +180,7 @@ static const std::map<llm_arch, const char *> LLM_ARCH_NAMES = {
     { LLM_ARCH_NANBEIGE,         "nanbeige"         },
     { LLM_ARCH_QWEN3TTS,         "qwen3tts"         },
     { LLM_ARCH_POCKETTTS,        "pockettts"        },
-    { LLM_ARCH_MOSHI,            "moshi"            },
-    { LLM_ARCH_ZONOS3,           "zonos3"           },
-    { LLM_ARCH_KOKORO,           "kokoro"           },
-    { LLM_ARCH_TINY_VOCA,        "tiny-voca"        },
-    { LLM_ARCH_K2_HORIZON,       "k2-horizon"       },
-    { LLM_ARCH_BEAM,             "beam"             },
-    { LLM_ARCH_ERGO,             "ergo"             },
-    { LLM_ARCH_KOLIBRI1,         "kolibri1"         },
-    { LLM_ARCH_RICURSIVE,        "ricursive"        },
-    { LLM_ARCH_INKLING2,         "inkling2"         },
-    { LLM_ARCH_INKLING2_LOOP,    "inkling2_loop"    },
-    { LLM_ARCH_DOMYN_EDGE,       "domynedge"        },
+    { LLM_ARCH_INSTELLA_MOE,     "instella-moe"     },
     { LLM_ARCH_UNKNOWN,          "(unknown)"        },
 };
 
@@ -1611,7 +1600,7 @@ bool llm_arch_supports_sm_tensor(const llm_arch & arch) {
         case LLM_ARCH_HY_V4:
         case LLM_ARCH_HY_V4_FLASH:
         case LLM_ARCH_DOTS3NOTE:
-        case LLM_ARCH_XING4_0:
+        case LLM_ARCH_INSTELLA_MOE:
         case LLM_ARCH_GLM_DSA:
         case LLM_ARCH_BITNET:
         case LLM_ARCH_T5:
